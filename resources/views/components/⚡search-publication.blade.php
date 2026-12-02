@@ -8,7 +8,7 @@ use Livewire\WithoutUrlPagination;
 use Livewire\WithPagination;
 
 new class extends Component {
-  use WithPagination, WithoutUrlPagination;
+  use WithPagination;
 
   public $search;
   public $dateRange;
@@ -120,6 +120,6 @@ new class extends Component {
   </section>
 
   <footer class="mt-5 d-flex justify-content-center">
-    {{$this->posts->onEachSide(1)->links()}}
+    {{$this->posts->links()}}
   </footer>
 </div>
